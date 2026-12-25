@@ -6,8 +6,23 @@
 
 I build business applications, REST APIs, and tools that automate everyday workflows.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-carlosrcardoza.uk-205B43?style=flat-square)](https://carlosrcardoza.uk/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Cardoza-0A66C2?style=flat-square)](https://www.linkedin.com/in/carlosr-cardozar/)
 [![Email](https://img.shields.io/badge/Email-Let%27s%20connect-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cardozacarlosr@gmail.com)
+
+## Live demos
+
+Visit **[carlosrcardoza.uk](https://carlosrcardoza.uk/)** or open a project below. You can try all five in your browser without an account or installation.
+
+| Project | What to try | Source |
+| --- | --- | --- |
+| [**Ledger ↗**](https://budget.carlosrcardoza.uk/) | Edit an expense and see the monthly balance change. | [Code](https://github.com/crcardoza/budget-tracker-fullstack) |
+| [**Report Studio ↗**](https://reports.carlosrcardoza.uk/) | Turn three sample expenses into a PDF. | [Code](https://github.com/crcardoza/report-service-spring) |
+| [**LinkPocket ↗**](https://links.carlosrcardoza.uk/) | Create a short link and track the first click. | [Code](https://github.com/crcardoza/url-shortener-spring) |
+| [**Gather ↗**](https://recipes.carlosrcardoza.uk/) | Find a recipe by ingredient and save it to favorites. | [Code](https://github.com/crcardoza/recipe-book-web) |
+| [**Budget Tracker CLI ↗**](https://carlosrcardoza.uk/#terminal) | Run Java commands on a sample ledger. | [Code](https://github.com/crcardoza/budget-tracker-java) |
+
+Ledger, Report Studio and LinkPocket use separate 30-minute sessions. Please use fictional data. Gather saves recipes in your browser.
 
 ## About me
 
