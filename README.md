@@ -13,7 +13,7 @@ I build business applications, REST APIs, and tools that automate everyday workf
 
 ## Live demos
 
-Visit **[carlosrcardoza.uk](https://carlosrcardoza.uk/)** or open a project below. You can try all five in your browser without an account or installation.
+Visit **[carlosrcardoza.uk](https://carlosrcardoza.uk/)** or open a project below. You can try all 15 demos in English or Spanish in your browser without an account or installation.
 
 | Project | What to try | Source |
 | --- | --- | --- |
@@ -22,6 +22,18 @@ Visit **[carlosrcardoza.uk](https://carlosrcardoza.uk/)** or open a project belo
 | [**LinkPocket ↗**](https://links.carlosrcardoza.uk/) | Create a short link and track the first click. | [Code](https://github.com/crcardoza/url-shortener-spring) |
 | [**Gather ↗**](https://recipes.carlosrcardoza.uk/) | Find a recipe by ingredient and save it to favorites. | [Code](https://github.com/crcardoza/recipe-book-web) |
 | [**Budget Tracker CLI ↗**](https://carlosrcardoza.uk/#terminal) | Run Java commands on a sample ledger. | [Code](https://github.com/crcardoza/budget-tracker-java) |
+| [**NovaCart ↗**](https://carlosrcardoza.uk/labs/novacart/) | Build a cart, simulate checkout and print an invoice. | [Code](https://github.com/crcardoza/novacart) |
+| [**HireFlow ↗**](https://carlosrcardoza.uk/labs/hireflow/) | Publish jobs, apply with a sample CV and review candidates. | [Code](https://github.com/crcardoza/hireflow) |
+| [**Relay ↗**](https://carlosrcardoza.uk/labs/relay/) | Share a room link and chat across devices. | [Code](https://github.com/crcardoza/relay) |
+| [**Pulse ↗**](https://carlosrcardoza.uk/labs/pulse/) | Explore sales by market and export filtered data. | [Code](https://github.com/crcardoza/pulse) |
+| [**ServiceDesk ↗**](https://carlosrcardoza.uk/labs/servicedesk/) | Schedule technicians and invoice jobs in separate workspaces. | [Code](https://github.com/crcardoza/servicedesk) |
+| [**SkyLens ↗**](https://carlosrcardoza.uk/labs/skylens/) | Compare hourly forecasts across North Carolina. | [Code](https://github.com/crcardoza/skylens) |
+| [**Daymark ↗**](https://carlosrcardoza.uk/labs/daymark/) | Plan tasks and set browser reminders. | [Code](https://github.com/crcardoza/daymark) |
+| [**PocketVault ↗**](https://carlosrcardoza.uk/labs/pocketvault/) | Upload, retrieve and remove small temporary files. | [Code](https://github.com/crcardoza/pocketvault) |
+| [**InkDigit ↗**](https://carlosrcardoza.uk/labs/inkdigit/) | Draw a digit and inspect the closest image matches. | [Code](https://github.com/crcardoza/inkdigit) |
+| [**Boardroom ↗**](https://carlosrcardoza.uk/labs/boardroom/) | Sketch together in a shared drawing room. | [Code](https://github.com/crcardoza/boardroom) |
+
+Use fictional data in these demos. Payments are simulated. Chat and whiteboard links grant room access. Uploaded test files expire after 30 minutes.
 
 Ledger, Report Studio and LinkPocket use separate 30-minute sessions. Please use fictional data. Gather saves recipes in your browser.
 
