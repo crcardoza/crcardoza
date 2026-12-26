@@ -17,16 +17,16 @@ Visit **[carlosrcardoza.uk](https://carlosrcardoza.uk/)** or open a project belo
 
 | Project | What to try | Source |
 | --- | --- | --- |
+| [**NovaCart ↗**](https://carlosrcardoza.uk/labs/novacart/) | Simulate a payment, check stock and follow the order through shipment. | [Code](https://github.com/crcardoza/novacart) |
+| [**HireFlow ↗**](https://carlosrcardoza.uk/labs/hireflow/) | Post a job, apply as a candidate and move an application to interview. | [Code](https://github.com/crcardoza/hireflow) |
+| [**ServiceDesk ↗**](https://carlosrcardoza.uk/labs/servicedesk/) | Schedule a technician, complete a service call and issue an invoice. | [Code](https://github.com/crcardoza/servicedesk) |
 | [**Ledger ↗**](https://budget.carlosrcardoza.uk/) | Edit an expense and see the monthly balance change. | [Code](https://github.com/crcardoza/budget-tracker-fullstack) |
 | [**Report Studio ↗**](https://reports.carlosrcardoza.uk/) | Turn three sample expenses into a PDF. | [Code](https://github.com/crcardoza/report-service-spring) |
 | [**LinkPocket ↗**](https://links.carlosrcardoza.uk/) | Create a short link and track the first click. | [Code](https://github.com/crcardoza/url-shortener-spring) |
 | [**Gather ↗**](https://recipes.carlosrcardoza.uk/) | Find a recipe by ingredient and save it to favorites. | [Code](https://github.com/crcardoza/recipe-book-web) |
 | [**Budget Tracker CLI ↗**](https://carlosrcardoza.uk/#terminal) | Run Java commands on a sample ledger. | [Code](https://github.com/crcardoza/budget-tracker-java) |
-| [**NovaCart ↗**](https://carlosrcardoza.uk/labs/novacart/) | Build a cart, simulate checkout and print an invoice. | [Code](https://github.com/crcardoza/novacart) |
-| [**HireFlow ↗**](https://carlosrcardoza.uk/labs/hireflow/) | Publish jobs, apply with a sample CV and review candidates. | [Code](https://github.com/crcardoza/hireflow) |
 | [**Relay ↗**](https://carlosrcardoza.uk/labs/relay/) | Share a room link and chat across devices. | [Code](https://github.com/crcardoza/relay) |
 | [**Pulse ↗**](https://carlosrcardoza.uk/labs/pulse/) | Explore sales by market and export filtered data. | [Code](https://github.com/crcardoza/pulse) |
-| [**ServiceDesk ↗**](https://carlosrcardoza.uk/labs/servicedesk/) | Schedule technicians and invoice jobs in separate workspaces. | [Code](https://github.com/crcardoza/servicedesk) |
 | [**SkyLens ↗**](https://carlosrcardoza.uk/labs/skylens/) | Compare hourly forecasts across North Carolina. | [Code](https://github.com/crcardoza/skylens) |
 | [**Daymark ↗**](https://carlosrcardoza.uk/labs/daymark/) | Plan tasks and set browser reminders. | [Code](https://github.com/crcardoza/daymark) |
 | [**PocketVault ↗**](https://carlosrcardoza.uk/labs/pocketvault/) | Upload, retrieve and remove small temporary files. | [Code](https://github.com/crcardoza/pocketvault) |
@@ -35,7 +35,7 @@ Visit **[carlosrcardoza.uk](https://carlosrcardoza.uk/)** or open a project belo
 
 Use fictional data in these demos. Payments are simulated. Chat and whiteboard links grant room access. Uploaded test files expire after 30 minutes.
 
-Ledger, Report Studio and LinkPocket use separate 30-minute sessions. Please use fictional data. Gather saves recipes in your browser.
+NovaCart, HireFlow and ServiceDesk run on **Angular, Spring Boot and PostgreSQL**. Each visitor gets a temporary workspace. Payments and billing are simulated. Please use fictional data. Gather saves recipes in your browser.
 
 ## About me
 
