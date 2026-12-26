@@ -7,7 +7,8 @@
 I build business applications, REST APIs, and tools that automate everyday workflows.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-carlosrcardoza.uk-205B43?style=flat-square)](https://carlosrcardoza.uk/)
-[![Download CV (PDF)](https://img.shields.io/badge/Download_CV-PDF-1F4E78?style=flat-square)](https://carlosrcardoza.uk/cv.pdf)
+[![Download CV in English (PDF)](https://img.shields.io/badge/Download_CV-English_PDF-1F4E78?style=flat-square)](https://carlosrcardoza.uk/cv.pdf)
+[![Descargar CV en español (PDF)](https://img.shields.io/badge/Descargar_CV-Espa%C3%B1ol_PDF-205B43?style=flat-square)](https://carlosrcardoza.uk/cv-es.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Cardoza-0A66C2?style=flat-square)](https://www.linkedin.com/in/carlosr-cardozar/)
 [![Email](https://img.shields.io/badge/Email-Let%27s%20connect-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cardozacarlosr@gmail.com)
 
