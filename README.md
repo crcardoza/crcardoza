@@ -31,7 +31,7 @@ Visit **[carlosrcardoza.uk](https://carlosrcardoza.uk/)** or open a project belo
 | [**SkyLens ↗**](https://carlosrcardoza.uk/labs/skylens/) | Compare hourly forecasts across North Carolina. | [Code](https://github.com/crcardoza/skylens) |
 | [**Daymark ↗**](https://carlosrcardoza.uk/labs/daymark/) | Plan tasks and set browser reminders. | [Code](https://github.com/crcardoza/daymark) |
 | [**PocketVault ↗**](https://carlosrcardoza.uk/labs/pocketvault/) | Upload, retrieve and remove small temporary files. | [Code](https://github.com/crcardoza/pocketvault) |
-| [**InkDigit ↗**](https://carlosrcardoza.uk/labs/inkdigit/) | Draw a digit and inspect the closest image matches. | [Code](https://github.com/crcardoza/inkdigit) |
+| [**InkDigit ↗**](https://carlosrcardoza.uk/labs/inkdigit/) | Draw a digit and compare the three most likely predictions. | [Code](https://github.com/crcardoza/inkdigit) |
 | [**Boardroom ↗**](https://carlosrcardoza.uk/labs/boardroom/) | Sketch together in a shared drawing room. | [Code](https://github.com/crcardoza/boardroom) |
 
 Use fictional data in these demos. Payments are simulated. Chat and whiteboard links grant room access. Uploaded test files expire after 30 minutes.
